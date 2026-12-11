@@ -18,7 +18,7 @@ public class RiotController : ControllerBase
         Losses = 0
     };
 }
-    private const string RIOT_API_KEY = "RGAPI-058b7120-a68d-4fb6-8d1e-cee76d53060a";
+    private const string RIOT_API_KEY = "";
 
 
 [HttpGet("Lol/{gameName}/{tagLine}")]
